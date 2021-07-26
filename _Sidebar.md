@@ -1,29 +1,35 @@
 ## Project Details
 
-[Description]()
+[Description](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Project-Description)
 
-[Timeline]()
+[Timeline](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Project-Timeline)
 
 ## IAQ Background
 
-[Carbon Dioxide]()
+[Carbon Dioxide](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Carbon-Dioxide)
 
-[Particulate Matter]()
+[Particulate Matter](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Particulate-Matter)
 
-[Total Volatile Organic Compounds]()
+[Total Volatile Organic Compounds](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Total-Volatile-Organic-Compounds)
 
-[Radon]()
+[Radon](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Radon)
 
-[Temperature]()
+[Temperature](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Temperature)
 
-[Relative Humidity]()
+[Relative Humidity](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Relative-Humidity)
 
 ## Sensor Network
 
-[Devices]()
+[Devices](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/IAQ-Sensors)
 
-[Locations]()
+[Locations](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Sensor-Locations)
 
 ## Dashboard
 
+[Configuration](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Dashboard-Configuration)
+
 ## Storefront
+
+### [Location](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Storefront-Location)
+
+### [Renting Devices](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Renting-Devices)
