@@ -8,7 +8,14 @@ The higher education sector is a unique environment since it functions as a work
 In this research project, we will develop and deploy a sensor network on the university campus to provide continuously-measured IAQ monitoring of a few key pollutants: carbon dioxide, particulate matter of various sizes, total volatile organic compounds, and radon. We propose to use 10 sets of two, commercially-available devices to monitor these pollutants in addition to temperature and humidity.
 
 ### Sensor Locations
-Two sets of devices will be placed in building spaces across the University of Texas at Austin that have similar use types: (1) small-capacity ($<$50 occupants) classrooms, (2) large-capacity ($>$300 occupants) classrooms, (3) on-campus cafeterias, (4) student common areas, and (5) building entrance lobbies. Measurements from these spaces will help identify typical concentrations of air pollutants that students are exposed to on a daily basis. In addition, facility and building managers can use these measurements to help make informed decisions regarding retrofits and other building improvements. 
+Two sets of devices will be placed in building spaces across the University of Texas at Austin that have similar use types: 
+1. small-capacity classrooms (<50 occupants)
+2. large-capacity classrooms (>300 occupants)
+3. on-campus cafeterias
+4. student common areas
+5. other building common areas
+
+Measurements from these spaces will help identify typical concentrations of air pollutants that students are exposed to on a daily basis. In addition, facility and building managers can use these measurements to help make informed decisions regarding retrofits and other building improvements. 
 
 ### Sensor Considerations
 The devices we propose to use are small, quiet, portable, and unobtrusive. The only requirements these devices need are a traditional wall-plug and constant connection to a WiFi network, both of which the university can supply. Once powered and connected, these devices can be accessed remotely from any location with an Internet connection and proper security credentials. Since the devices are small, affordable, and their requirements low, the project is scalable, in addition to being easy to relocate should facility managers wish to measure other building spaces. 
