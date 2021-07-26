@@ -1,0 +1,1 @@
+The Intelligent Environments Lab (IEL) is located in ECJ and serves as the physical location for the storefront. The IEL space is continually occupied during normal business hours so anyone who was loaned out the equipment should have no issues checking out or returning the devices.
