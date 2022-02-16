@@ -38,4 +38,4 @@
 
 [PurpleAir Registration]()
 
-[AirThings Beacon]()
+[AirThings Beacon](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/AirThings-Beacon)
