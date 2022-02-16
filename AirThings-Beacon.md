@@ -146,6 +146,26 @@ sh install.sh
 ### Configuring the VPN
 We have a VPN service that we use which allows us to easily connect to the devices. The primary libraries have already been downloaded, we just have to link the device to our account.
 
+1. Generate a one-time or multiple-use authorization key from the settings page on [Tailscale](https://login.tailscale.com). We have a dedicated Tailscale account for this project under the email iel.bomp@gmail.com. A multiple-use key has already been generated and can be provided to you by Hagen or simply use a single-use key.
+
+2. Type the following command to get Tailscale running on the RPi: 
+
+```bash
+sudo tailscale up --authkey <authorization_key_from_tailscale>
+```
+
+replacing `<authorization_key_from_tailscale>` with a one-time or multiple-use authorization key (see point below for more information).
+
+3. Confirm connection on the RPi on the [machines page](https://login.tailscale.com/admin/machines) for Tailscale. 
+
+4. Click the three dots to the right to rename the device with the _same_ name used when connecting to the UT IoT network: "AirThings_Beacon_<last_four_of_AirThing_Serial_No>" replacing <last_four_of_AirThing_Serial_No> with the corresponding AirThings serial number which can be found by looking at the registered devices on your AirThings dashboard.
+
+5. Click the three dots again and select the option to "Disable key expiry".
+
+![tailscale_machine_settings](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/blob/master/references/wiki_images/tailscale_machine_settings.png)
+
+7. You should now be able to access the AirThings Beacon with a static IP address! 
+
 ## WavePlus Reader Software
 Next is to configure the software to read from the correct AirThings device.
 
