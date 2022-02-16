@@ -33,3 +33,9 @@
 [Location](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Storefront-Location)
 
 [Renting Devices](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Renting-Devices)
+
+## Setup
+
+[PurpleAir Registration]()
+
+[AirThings Beacon]()
