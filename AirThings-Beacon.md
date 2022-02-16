@@ -1,4 +1,3 @@
-# AirThings Beacon
 One of the issues we encountered when using the AirThings Wave Plus device is that the communication range between the sensor and hub is limited and thus interferes with our ability to set up multiple devices across multiple locations without the use of one hub per sensor. To get around this issue, we found that some people had programmed a Raspberry Pi (RPi) micro-computer to connect to and ping AirThings sensors via Bluetooth (BLE) to measure the indoor air quality (IAQ). These data would then be stored on the RPi. We can then SSH into the RPi beacons and pull the data since these devices will all be on campus and thus have IoT connectivity. This solution alleviates two issues:
 1. The need for excessive hubs which are costly
 2. The need for the AirThings business and their API which is challenging to use (based on our team's expertise) and has another small cost associated with it. 
