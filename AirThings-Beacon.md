@@ -115,6 +115,36 @@ and you should get periodic updates as the RPi pings the site. Type `ctrl+c` to 
 
 ## Downloading the Repo and Necessary Libraries
 
+### Install Git, Clone, and Install Libraries
+
+1. On the RPi, install git with
+
+```bash
+sudo apt install git
+```
+
+2. Clone the [AirThings WavePlus Beacon repo](https://github.com/intelligent-environments-lab/airthings-waveplus-beacon) in the home directory with
+
+```bash
+git clone https://github.com/intelligent-environments-lab/airthings-waveplus-beacon.git
+```
+
+3. Check that the repo was successfully cloned by typing `ls` and look for the directory "airthings-waveplus-beacon" directory
+
+4. Move into the newly created directory with
+
+```bash
+cd airthings-waveplus-beacon
+```
+
+and run the install shell script with
+
+```bash
+sh install.sh
+```
+
+### Configuring the VPN
+We have a VPN service that we use which allows us to easily connect to the devices. The primary libraries have already been downloaded, we just have to link the device to our account.
 
 ## WavePlus Reader Software
 Next is to configure the software to read from the correct AirThings device.
