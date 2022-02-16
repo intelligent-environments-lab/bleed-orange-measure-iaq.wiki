@@ -40,15 +40,15 @@ which should pull up a window that looks similar to this but might be slightly d
 
 4. The keyboard needs to be corrected since when you press the `shift+"` you will get the `@` character usually. Scroll down to `Change Keyboard Layout` and press enter. There should be a short pause as the RPi loads.
 
-5. Choose the option for the Generic 104-key PC (should be the option directly above the one the RPi defaults to)
+5. Choose the option for the "Generic 104-key PC" (should be the option directly above the one the RPi defaults to)
 
-6. Choose "English (OTHER)"
+6. Choose "OTHER"
 
 7. Choose "English (US)"
 
-8. Choose "English"
+8. Choose "English (US)"
 
-9. Press enter twice for the next two options about the compose key. 
+9. Press enter twice for the next two options: AltGr (default for the keyboard) and Compose Key (no compose key). 
 
 ##### WLAN Country
 
@@ -87,7 +87,7 @@ ifconfig
 
 5. In the top prompt, enter the MAC address you copied down earlier.
 
-6. For the "Device Description", use "AirThings_Beacon_<last_four_of_AirThing_Serial_No>" replacing <last_four_of_AirThing_Serial_No> with the corresponding AirThings serial number which can be found by looking at the registered devices on your AirThings dashboard:
+6. For the "Device Description", use "airthings-beacon-<last_four_of_AirThing_Serial_No>" replacing <last_four_of_AirThing_Serial_No> with the corresponding AirThings serial number which can be found by looking at the registered devices on your AirThings dashboard:
 
 ![AirThings_serial_no](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/blob/master/references/wiki_images/airthings_serial_no.png)
 
@@ -158,7 +158,7 @@ replacing `<authorization_key_from_tailscale>` with a one-time or multiple-use a
 
 3. Confirm connection on the RPi on the [machines page](https://login.tailscale.com/admin/machines) for Tailscale. 
 
-4. Click the three dots to the right to rename the device with the _same_ name used when connecting to the UT IoT network: "AirThings_Beacon_<last_four_of_AirThing_Serial_No>" replacing <last_four_of_AirThing_Serial_No> with the corresponding AirThings serial number which can be found by looking at the registered devices on your AirThings dashboard.
+4. Click the three dots to the right to rename the device with the _same_ name used when connecting to the UT IoT network: "airthings-beacon-<last_four_of_AirThing_Serial_No>" replacing <last_four_of_AirThing_Serial_No> with the corresponding AirThings serial number which can be found by looking at the registered devices on your AirThings dashboard.
 
 5. Click the three dots again and select the option to "Disable key expiry".
 
