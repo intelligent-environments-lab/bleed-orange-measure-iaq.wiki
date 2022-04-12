@@ -166,8 +166,51 @@ replacing `<authorization_key_from_tailscale>` with a one-time or multiple-use a
 
 7. You should now be able to access the AirThings Beacon with a static IP address! 
 
+### Additional Configuration Settings
+Some last touches to set up the RPi
+
+#### Enable SSH
+We won't be able to get into the devices unless you enable SSH through another
+
+```bash
+sudo raspi-config
+```
+
+Again, this will pull up the following window.
+
+![raspi-config](https://spellfoundry.com/wp/wp-content/uploads/2020/06/Raspi-config-Welcome-screen-768x419.png)
+
+This time, choose `3 Interface Options` followed by `P2 SSH`. You will be prompted if you would like to enable SSH, which you should choose the option for yes. 
+
+#### Scheduled Reboot
+After a while, the RPi starts to get tired so we program in a daily reboot at 23:59 through the crontab. Start by editing crontab by:
+
+```bash
+sudo crontab - e
+```
+
+The first time you do this, the RPi will prompt you with which editor you would like to use. We suggest `nano` since this is the simplest interface. Once editing, add the following line to the _bottom_ of the file:
+
+```bash
+59 23 * * * /sbin/shutdown -r now
+```
+
+More explanation for this line can be found [here](https://smarthomepursuits.com/how-to-reboot-raspberry-pi-on-a-schedule/), but we are telling the RPi to reboot at 23:59 each day.
+
 ## WavePlus Reader Software
 Next is to configure the software to read from the correct AirThings device.
+
+### Setup Save Directory
+Before running the software, we need to include a new directory. At the home directory type:
+
+```bash
+sudo mkdir DATA
+```
+
+which will create the `DATA` directory where the software will attempt to save the measured data. 
+
+### Installing and Updating Service File
+The steps for doing this are provided in the readme file of the [airthings-waveplus-beacon](https://github.com/intelligent-environments-lab/airthings-waveplus-beacon) repository. 
 
 ## Testing
 Lastly, we need to test that the RPi and AirThings sensor are playing nicely. 
