@@ -186,7 +186,7 @@ This time, choose `3 Interface Options` followed by `P2 SSH`. You will be prompt
 After a while, the RPi starts to get tired so we program in a daily reboot at 23:59 through the crontab. Start by editing crontab by:
 
 ```bash
-sudo crontab - e
+sudo crontab -e
 ```
 
 The first time you do this, the RPi will prompt you with which editor you would like to use. We suggest `nano` since this is the simplest interface. Once editing, add the following line to the _bottom_ of the file:
