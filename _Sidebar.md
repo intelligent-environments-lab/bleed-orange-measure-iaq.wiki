@@ -34,6 +34,8 @@
 
 [Renting Devices](https://github.com/intelligent-environments-lab/bleed-orange-measure-iaq/wiki/Renting-Devices)
 
+[Device Availability]()
+
 ## Setup
 
 [PurpleAir Registration]()
