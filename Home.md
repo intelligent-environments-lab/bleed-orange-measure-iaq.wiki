@@ -1,5 +1,8 @@
 Welcome to the Bleed Orange, Measure IAQ wiki!
 
+<div id='PurpleAirWidget_27571_module_PM25_conversion_C0_average_0_layer_standard'>Loading PurpleAir Widget...</div>
+<script src='https://www.purpleair.com/pa.widget.js?key=FEQZ45FCTV9OQGEN&module=PM25&conversion=C0&average=0&layer=standard&container=PurpleAirWidget_27571_module_PM25_conversion_C0_average_0_layer_standard'></script>
+
 # Current Conditions
 
 ### Carbon Dioxide
